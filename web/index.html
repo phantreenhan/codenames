@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mật Từ là trò chơi đoán từ tiếng Việt dành cho hai đội.">
+  <title>Mật Từ — Bàn giải mã</title>
+  <link rel="icon" href="favicon.png">
+  <style>
+    html, body { margin: 0; height: 100%; }
+    html { background: #f5f2ed; }
+  </style>
+  <script>
+    try {
+      if (localStorage.getItem('mat-tu.theme') === 'dark') {
+        document.documentElement.style.backgroundColor = '#121417';
+      }
+    } catch {}
+  </script>
+</head>
+<body>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
